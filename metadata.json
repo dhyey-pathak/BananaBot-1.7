@@ -1,0 +1,6 @@
+{
+  "name": "Bananabot 5.0",
+  "description": "Bananabot 5.0 — a distinctive paper-grunge AI assistant powered by the Google Gemini Interactions API with streaming responses, deep reasoning, and persistent conversations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
